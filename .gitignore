@@ -1,0 +1,14 @@
+.DS_Store
+.env
+/node_modules/
+
+# React Router
+/.react-router/
+/build/
+
+*storybook.log
+storybook-static
+
+.lcov*
+lcov.info
+.vscode/settings.json
